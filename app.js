@@ -1,6 +1,6 @@
-const TOTAL = 10;
-const PAGE_W = 1323;
-const PAGE_H = 1819;
+const TOTAL = 6;
+const PAGE_W = 1361;
+const PAGE_H = 1871;
 
 const stage = document.getElementById("stage");
 const sizer = document.getElementById("sizer");
