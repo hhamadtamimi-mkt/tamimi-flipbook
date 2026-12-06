@@ -1,6 +1,7 @@
-const TOTAL = 6;
+const TOTAL = 7;
 const PAGE_W = 1361;
 const PAGE_H = 1871;
+const ISSUE = "2026-12-06";
 
 const stage = document.getElementById("stage");
 const sizer = document.getElementById("sizer");
@@ -20,7 +21,7 @@ const zoomLevel = document.getElementById("zoom-level");
 
 function pageSrc(index) {
   const n = String(index + 1).padStart(2, "0");
-  return `pages/page-${n}.webp`;
+  return `pages/page-${n}.webp?v=${ISSUE}`;
 }
 
 for (let i = 0; i < TOTAL; i += 1) {
